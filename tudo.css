@@ -1,0 +1,24 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.card {
+  max-width: 500px;
+  margin: auto;
+}
+
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-text {
+  flex: 1;
+  margin-right: 10px;
+  word-break: break-word;
+}
+
+button {
+  border-radius: 8px;
+}
